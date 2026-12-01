@@ -13,4 +13,4 @@ Then open http://localhost:8000
 - `index.html` – all page content
 - `style.css` – design
 - `script.js` – menu, flip cards, map legend, scroll effects
-- `images/` – put new photos here (the hero photo can go in as `images/hero.jpg`)
+- `site-map.png` – annotated site map (keep it in the same folder as index.html)
