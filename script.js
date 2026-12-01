@@ -40,3 +40,11 @@ window.addEventListener('scroll', () => {
   secs.forEach((s, i) => { if (s && s.offsetTop <= y) idx = i; });
   links.forEach((a, i) => a.classList.toggle('active', i === idx));
 }, { passive: true });
+
+// Map view tabs (DOE map / aerial)
+document.querySelectorAll('.map-tabs button').forEach(b => {
+  b.addEventListener('click', () => {
+    document.querySelectorAll('.map-tabs button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('figure.map[data-view]').forEach(f => f.hidden = f.dataset.view !== b.dataset.map);
+  });
+});

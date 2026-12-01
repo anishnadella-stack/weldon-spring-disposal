@@ -18,10 +18,10 @@
   <nav class="nav">
     <a href="#visit">Visit</a>
     <a href="#history">History</a>
-    <a href="#solution">The Solution</a>
+    <a href="#cleanup">Cleanup</a>
+    <a href="#concerns">Concerns</a>
     <a href="#myths">Myths vs. Facts</a>
-    <a href="#hotspots">3 Hotspots</a>
-    <a href="#memorial">Memorial</a>
+    <a href="#hotspots">Hotspots</a>
     <a href="#remaining">What's Left</a>
     <a href="#plan">Our Plan</a>
     <a href="#learn">Learn More</a>
@@ -34,7 +34,7 @@
     <p class="eyebrow">St. Charles County, Missouri</p>
     <h1>For decades, the word was <em>secret</em>.<br>It's time for it to be <em>understood</em>.</h1>
     <p class="lede">Weldon Spring made explosives for World War II and processed uranium for the Cold War. Its waste is now sealed in a 41-acre engineered disposal cell you can climb. Most people don't know it's there, or that the main cleanup was finished back in 2001.</p>
-    <p class="lede thesis"><b>The engineering problem was solved. The information problem wasn't.</b> Our plan: get students to the site, get facts to families, and help eligible residents file for compensation before the <b>Dec. 31, 2027</b> RECA deadline.</p>
+    <p class="lede thesis"><b>The engineering problem was solved. The information problem wasn't.</b> The waste is contained, but some groundwater under the site still isn't improving, and most of that data sits in technical reports few people read. Our plan: get students to the site, put the data in plain language, and help eligible residents file for compensation before the <b>Dec. 31, 2027</b> RECA deadline.</p>
     <div class="hero-cta">
       <a class="btn" href="#history">Start the story</a>
       <a class="btn ghost" href="#plan">See our plan</a>
@@ -84,22 +84,31 @@
   <div class="wrap">
     <p class="kicker">02 · Reading the landscape</p>
     <h2>Where the waste used to be</h2>
-    <p class="intro">The pale hexagon is the disposal cell. The colored outlines show where the old waste ponds sat before cleanup. Today they are prairie. Hover over or tap a legend item.</p>
+    <p class="intro">Today the site is prairie around a single disposal cell. Before cleanup, four raffinate pits and two ponds held the plant's radioactive and chemical waste. Switch between DOE's official map and the aerial view, and tap a legend item to learn what each one held.</p>
     <div class="map-wrap">
-      <figure class="map">
-        <img src="site-map.png" alt="Aerial view of the Weldon Spring Site with the disposal cell and former raffinate pit locations outlined in color">
-        <figcaption>Base imagery: Google Earth. Annotations by the project team.</figcaption>
-      </figure>
+      <div>
+        <div class="map-tabs" role="tablist">
+          <button class="on" data-map="doe" role="tab">Official DOE map</button>
+          <button data-map="aerial" role="tab">Aerial view today</button>
+        </div>
+        <figure class="map" data-view="doe">
+          <img src="doe-site-map.png" alt="DOE map showing the historical locations of Raffinate Pits 1 to 4, Frog Pond and Ash Pond around the disposal cell, with the Interpretive Center, Hamburg Trail and site entrance on Highway 94">
+          <figcaption>Fig. 1. Historical location of the raffinate pits, Frog Pond and Ash Pond. From <cite>Weldon Spring Site Seventh Five-Year Review</cite> (DOE Office of Legacy Management, 2026), p. 7.</figcaption>
+        </figure>
+        <figure class="map" data-view="aerial" hidden>
+          <img src="site-map.png" alt="Aerial view of the Weldon Spring Site with the disposal cell and former raffinate pit locations outlined in color">
+          <figcaption>Base imagery: Google Earth. Outlines by the project team; colors match the legend.</figcaption>
+        </figure>
+      </div>
       <ul class="legend">
-        <li data-c="#1f6b45"><i style="background:#1f6b45"></i><div><b>Raffinate Pit 1</b><span>Small pit in the south (dark green)</span></div></li>
-        <li data-c="#2f7fd6"><i style="background:#2f7fd6"></i><div><b>Raffinate Pit 2</b><span>Small pit beside Pit 1 (blue)</span></div></li>
-        <li data-c="#3fae49"><i style="background:#3fae49"></i><div><b>Raffinate Pit 3</b><span>Large pit west of the cell (green)</span></div></li>
-        <li data-c="#f08a1c"><i style="background:#f08a1c"></i><div><b>Raffinate Pit 4</b><span>Largest pit. Old plant equipment was dumped here in the late 1960s (orange)</span></div></li>
-        <li data-c="#e8d23a"><i style="background:#e8d23a"></i><div><b>Ash Pond</b><span>North of the cell (yellow)</span></div></li>
-        <li data-c="#d63a3a"><i style="background:#d63a3a"></i><div><b>Frog Pond</b><span>East edge of the site (red)</span></div></li>
+        <li data-c="#1f6b45"><i style="background:#1f6b45"></i><div><b>Raffinate Pits 1 &amp; 2</b><span>Small pits south of the cell. Built 1958–64 to receive radioactive and chemical slurries piped from the plant.</span></div></li>
+        <li data-c="#3fae49"><i style="background:#3fae49"></i><div><b>Raffinate Pit 3</b><span>Large pit west of the cell. The pits held uranium and thorium residues, radium, arsenic, cyanide and nitrate, and some liquid drained off site.</span></div></li>
+        <li data-c="#f08a1c"><i style="background:#f08a1c"></i><div><b>Raffinate Pit 4</b><span>The largest. Plant equipment was dumped here in the late 1960s. A well just west of it still has the highest uranium readings on the site (see <a href="#concerns">concerns</a>).</span></div></li>
+        <li data-c="#e8d23a"><i style="background:#e8d23a"></i><div><b>Ash Pond</b><span>Took fly ash from the plant's coal-fired steam plant. Uranium and nitrate were found in its water in 1990.</span></div></li>
+        <li data-c="#d63a3a"><i style="background:#d63a3a"></i><div><b>Frog Pond</b><span>A fire-control pond. Its water and sediment held uranium, chloride and explosives residue.</span></div></li>
       </ul>
     </div>
-    <p class="note">The raffinate pits held sludge left over from uranium processing. It put radium, thorium and uranium, along with chemical contaminants, into the soil and groundwater. That is why the pits, not just the buildings, had to be drained and dug out. <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Source: Missouri DNR</a></p>
+    <p class="note">The raffinate pits held several hundred to several thousand picocuries per gram (pCi/g) of uranium, radium and thorium. All six ponds held radioactive water, along with heavy metals such as arsenic and chromium. That's why the pits, not just the buildings, had to be drained and dug out. <a class="src" href="https://lmpublicsearch.lm.doe.gov/LMSites/S31922_WEL_Sixth5YearReview.pdf" target="_blank" rel="noopener">DOE five-year review</a></p>
   </div>
 </section>
 
@@ -143,28 +152,41 @@
   </div>
 </section>
 
-<section class="section">
+<section class="section" id="cleanup">
   <div class="wrap">
-    <p class="kicker">05 · How the contamination happened</p>
-    <h2>The TNT process, step by step</h2>
-    <p class="intro">TNT went into artillery shells, bombs, depth charges, naval mines and demolition charges. DNT was used in small-arms ammunition and as a starting material for TNT. It also acts as a water repellent, which let ammunition fire in wet conditions.</p>
-    <div class="flow">
-      <div class="step">Raw materials<small>Toluene + processing chemicals</small></div>
-      <div class="arrow">→</div>
-      <div class="step">Explosive production<small>Manufacture of TNT &amp; DNT</small></div>
-      <div class="arrow">→</div>
-      <div class="step">Finishing &amp; handling<small>Preparing the explosives</small></div>
-      <div class="arrow">→</div>
-      <div class="step done">Finished products<small>TNT &amp; DNT</small></div>
+    <p class="kicker">05 · How they cleaned it up</p>
+    <h2>Fifteen years, two sites, one cell</h2>
+    <p class="intro">The cleanup covered two separate properties: the chemical plant with its pits and ponds, and a 9-acre limestone quarry about 4 miles southwest. Both had to be dug out, the water treated and the waste brought to one place.</p>
+    <div class="grid-2">
+      <ol class="timeline compact">
+        <li><span class="yr">1986</span><div><b>Cleanup starts.</b> Crews deal with immediate hazards like contaminated runoff, remove asbestos, and prepare the buildings to be taken apart.</div></li>
+        <li><span class="yr">Late '80s</span><div><b>Measuring the problem.</b> Buildings, soil, sediment, surface water and groundwater are tested. The work is split into four parts: the chemical plant, quarry bulk waste, quarry residuals and groundwater.</div></li>
+        <li><span class="yr">1990</span><div><b>Treat the water first.</b> DOE decides to treat the water in Frog Pond, Ash Pond and all four pits. Treated water is tested before it is released to the Missouri River.</div></li>
+        <li><span class="yr">1992–93</span><div><b>Treatment plants open.</b> Quarry water treatment begins in 1992. In 1993 the chemical plant treatment starts and quarry excavation begins, with dug-up material held in a controlled staging area.</div></li>
+        <li><span class="yr">1995</span><div><b>Quarry bulk waste removed.</b> Debris, equipment, residues and drums come out. This removed a major source, but not the contamination already in the groundwater.</div></li>
+        <li><span class="yr">Late '90s–2001</span><div><b>Into the cell.</b> Pit sludges are stabilized and solidified. Soil, sediment, quarry waste and sediment from Busch Lake 36 are placed in the disposal cell.</div></li>
+        <li><span class="yr">June 3, 2001</span><div><b>Last waste placed.</b> The quarry is backfilled with clean soil.</div></li>
+        <li><span class="yr">2004</span><div><b>Groundwater plan chosen.</b> DOE selects monitored natural attenuation (letting natural processes lower contamination while it is tracked), plus limits on groundwater use.</div></li>
+        <li class="now"><span class="yr">2024</span><div><b>A warning sign.</b> DOE reports that uranium levels at two locations near the former raffinate pits are not decreasing and brings in national laboratory help. <a class="src" href="https://www.energy.gov/lm/articles/weldon-spring-missouri-site-community-involvement-faq" target="_blank" rel="noopener">DOE FAQ</a></div></li>
+      </ol>
+      <div>
+        <h3 class="sub-h">What they were cleaning up</h3>
+        <p>Before cleanup, DOE measured dozens of metals and chemicals across the plant. A few of the highest readings:</p>
+        <div class="stat-list">
+          <div><strong>1,100</strong><span>mg/kg arsenic in raffinate pit sludge</span></div>
+          <div><strong>1,900</strong><span>mg/kg lead in plant soil</span></div>
+          <div><strong>200,000</strong><span>µg/L nitrate in surface water on site</span></div>
+          <div><strong>110</strong><span>µg/L TNT in surface water <em>off</em> site</span></div>
+        </div>
+        <details class="fulltable">
+          <summary>See DOE's full contaminant table</summary>
+          <img src="doe-table1a.png" alt="DOE Table 1, part 1: concentration ranges of chemical contaminants prior to remediation at the chemical plant" loading="lazy">
+          <img src="doe-table1b.png" alt="DOE Table 1, part 2: concentration ranges of organic compounds and explosives prior to remediation" loading="lazy">
+          <p class="small">Table 1. Concentration ranges of chemical contaminants before remediation at the chemical plant. From <cite>Weldon Spring Site Seventh Five-Year Review</cite> (DOE Office of Legacy Management, 2026), p. 7 (originally DOE 1993 Record of Decision).</p>
+        </details>
+        <p class="small">What the factories used: the ordnance works used toluene, nitric acid, sulfuric acid and sodium sulfite to make TNT and DNT. The uranium plant handled uranium ore, uranium trioxide, uranium metal and thorium. Investigators tracked uranium-238, uranium-235, thorium-232, thorium-230, radium-226 and radium-228.</p>
+      </div>
     </div>
-    <div class="flow warn">
-      <div class="step">Production &amp; purification</div>
-      <div class="arrow">→</div>
-      <div class="step">Waste streams<small>Wastewater + chemical residue</small></div>
-      <div class="arrow">→</div>
-      <div class="step bad">Contamination<small>Soil, sediment, groundwater, some springs</small></div>
-    </div>
-    <p class="note"><b>Why this matters today:</b> the explosives are long gone, but their byproducts (nitroaromatics) are still in the groundwater under the old ordnance works. That's one of the open items in <a href="#remaining">what's left to do</a>.</p>
   </div>
 </section>
 
@@ -195,14 +217,70 @@
         <p class="small light">Video: DOE Office of Legacy Management's short overview of the site's history and the monitoring that continues today. It shows the cell from the ground, which a map can't.</p>
       </div>
     </div>
+    <div class="grid-2 leachate">
+      <div>
+        <h3>How the cell keeps water from carrying waste out</h3>
+        <p>Rain that seeps into the cell becomes <b>leachate</b>. It drains through perforated plastic pipes on top of the liner and flows by gravity to a sump on the north end. A second liner sits underneath. Anything that gets past the first liner is caught by a mesh layer and pumped to the same collection point.</p>
+        <p>The chart shows how much leachate the main system collects each day. It has held steady at roughly 40–70 gallons a day for a decade and drifted slightly down. That small, steady flow is what a working cell should look like: if the cover were failing, it would likely climb.</p>
+      </div>
+      <figure class="photo chart-img">
+        <img src="leachate-flow.png" alt="DOE line chart of primary leachate flow, daily averages from January 2016 to mid-2025, ranging from about 37 to 73 gallons per day, most recently 55" loading="lazy">
+        <figcaption>Primary leachate flow, daily averages, 2016–2025. From DOE Office of Legacy Management monitoring data.</figcaption>
+      </figure>
+    </div>
     <p class="big gap"><b>What's still missing is public knowledge.</b> Most people living near the site have never heard of the cell, or have only heard rumors. That gap is what <a href="#plan">our plan</a> addresses.</p>
+  </div>
+</section>
+
+<!-- ============ CONCERNS ============ -->
+<section id="concerns" class="section alt">
+  <div class="wrap">
+    <p class="kicker">07 · What regulators are still watching</p>
+    <h2>The cell is working. Some of the groundwater isn't improving.</h2>
+    <p class="intro">This is the part a quick visit won't show you. Missouri's Department of Natural Resources (DNR) reviews DOE's work, and it has raised real concerns about the groundwater under the site.</p>
+    <div class="concern-quotes">
+      <blockquote>The groundwater remedy “is not projected to return groundwater to its beneficial use within a reasonable timeframe.”<cite>Missouri DNR, on the 2021 five-year review <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Source</a></cite></blockquote>
+      <blockquote>DNR also found the network of monitoring wells “may not be adequate.” DOE's response is a 2026 plan to drill new deep monitoring wells.<cite><a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR</a> <a class="src" href="https://lmpublicsearch.lm.doe.gov/LMSites/50510-WellInstall.pdf" target="_blank" rel="noopener">DOE 2026 well plan</a></cite></blockquote>
+    </div>
+
+    <h3 class="sub-h">Then vs. now: what the wells show</h3>
+    <p class="small">Uranium is measured in picocuries per liter (pCi/L). The federal drinking-water limit (MCL) is 20 pCi/L. Nobody drinks this water, since groundwater use on the site is restricted, but the limit shows how far from “clean” it is.</p>
+    <div class="grid-2 charts">
+      <figure class="chart-card">
+        <figcaption><b>Chemical plant, well MW-4040 (west of Raffinate Pit 4)</b><span>About 16× the drinking-water limit, and essentially flat for more than a decade. This is what “not decreasing” looks like.</span></figcaption>
+        <svg viewBox="0 0 560 250" role="img" aria-label="Uranium at well MW-4040, picocuries per liter, by monitoring year" class="chart"><line x1="46" x2="550" y1="216.0" y2="216.0" class="grid"/><text x="40" y="220.0" class="ax" text-anchor="end">0</text><line x1="46" x2="550" y1="165.5" y2="165.5" class="grid"/><text x="40" y="169.5" class="ax" text-anchor="end">100</text><line x1="46" x2="550" y1="115.0" y2="115.0" class="grid"/><text x="40" y="119.0" class="ax" text-anchor="end">200</text><line x1="46" x2="550" y1="64.5" y2="64.5" class="grid"/><text x="40" y="68.5" class="ax" text-anchor="end">300</text><line x1="46" x2="550" y1="14.0" y2="14.0" class="grid"/><text x="40" y="18.0" class="ax" text-anchor="end">400</text><rect x="61.1" y="45.3" width="53.8" height="170.7" rx="3" fill="#b23a32"/><text x="88.0" y="40.3" class="val" text-anchor="middle">338</text><text x="88.0" y="238" class="ax" text-anchor="middle">2012–14</text><rect x="145.1" y="55.9" width="53.8" height="160.1" rx="3" fill="#b23a32"/><text x="172.0" y="50.9" class="val" text-anchor="middle">317</text><text x="172.0" y="238" class="ax" text-anchor="middle">2020–21</text><rect x="229.1" y="44.8" width="53.8" height="171.2" rx="3" fill="#b23a32"/><text x="256.0" y="39.8" class="val" text-anchor="middle">339</text><text x="256.0" y="238" class="ax" text-anchor="middle">2021–22</text><rect x="313.1" y="43.8" width="53.8" height="172.2" rx="3" fill="#b23a32"/><text x="340.0" y="38.8" class="val" text-anchor="middle">341</text><text x="340.0" y="238" class="ax" text-anchor="middle">2022–23</text><rect x="397.1" y="51.9" width="53.8" height="164.1" rx="3" fill="#b23a32"/><text x="424.0" y="46.9" class="val" text-anchor="middle">325</text><text x="424.0" y="238" class="ax" text-anchor="middle">2023–24</text><rect x="481.1" y="54.4" width="53.8" height="161.6" rx="3" fill="#b23a32"/><text x="508.0" y="49.4" class="val" text-anchor="middle">320</text><text x="508.0" y="238" class="ax" text-anchor="middle">2024–25</text><line x1="46" x2="550" y1="165.5" y2="165.5" class="trig"/><line x1="46" x2="550" y1="205.9" y2="205.9" class="mcl"/></svg><p class="chart-legend"><span class="k trig"></span>DOE trigger level (100) <span class="k mcl"></span>Drinking-water limit (20)</p>
+      </figure>
+      <figure class="chart-card">
+        <figcaption><b>Quarry, well MW-1007</b><span>Near zero for three years, then a sudden spike to 5,413 pCi/L in 2023–24, after the 2022–23 drought.</span></figcaption>
+        <svg viewBox="0 0 560 250" role="img" aria-label="Uranium at quarry well MW-1007, picocuries per liter, by monitoring year" class="chart"><line x1="46" x2="550" y1="216.0" y2="216.0" class="grid"/><text x="40" y="220.0" class="ax" text-anchor="end">0</text><line x1="46" x2="550" y1="165.5" y2="165.5" class="grid"/><text x="40" y="169.5" class="ax" text-anchor="end">1,500</text><line x1="46" x2="550" y1="115.0" y2="115.0" class="grid"/><text x="40" y="119.0" class="ax" text-anchor="end">3,000</text><line x1="46" x2="550" y1="64.5" y2="64.5" class="grid"/><text x="40" y="68.5" class="ax" text-anchor="end">4,500</text><line x1="46" x2="550" y1="14.0" y2="14.0" class="grid"/><text x="40" y="18.0" class="ax" text-anchor="end">6,000</text><rect x="64.1" y="216.0" width="64.5" height="0.0" rx="3" fill="#c98a10"/><text x="96.4" y="211.0" class="val" text-anchor="middle">0.82</text><text x="96.4" y="238" class="ax" text-anchor="middle">2020–21</text><rect x="164.9" y="215.9" width="64.5" height="0.1" rx="3" fill="#c98a10"/><text x="197.2" y="210.9" class="val" text-anchor="middle">1.5</text><text x="197.2" y="238" class="ax" text-anchor="middle">2021–22</text><rect x="265.7" y="216.0" width="64.5" height="0.0" rx="3" fill="#c98a10"/><text x="298.0" y="211.0" class="val" text-anchor="middle">1.4</text><text x="298.0" y="238" class="ax" text-anchor="middle">2022–23</text><rect x="366.5" y="33.8" width="64.5" height="182.2" rx="3" fill="#c98a10"/><text x="398.8" y="28.8" class="val" text-anchor="middle">5,413</text><text x="398.8" y="238" class="ax" text-anchor="middle">2023–24</text><rect x="467.3" y="195.0" width="64.5" height="21.0" rx="3" fill="#c98a10"/><text x="499.6" y="190.0" class="val" text-anchor="middle">624</text><text x="499.6" y="238" class="ax" text-anchor="middle">2024–25</text><line x1="46" x2="550" y1="205.9" y2="205.9" class="trig"/></svg><p class="chart-legend"><span class="k trig"></span>DOE target level (300)</p>
+      </figure>
+    </div>
+    <div class="cards-3 data-cards">
+      <article class="spot"><span class="status warn">Rising</span><h3>Nitrate, well MW-2047</h3><p>126 → 141 mg/L from 2020–21 to 2024–25, about 14× the 10 mg/L drinking-water limit. A nearby well, MW-4013, is falling (112 → 74).</p></article>
+      <article class="spot"><span class="status warn">Swinging</span><h3>Explosives near Frog Pond</h3><p>2,6-DNT at MW-2012 has bounced between 33 and 156 µg/L. At MW-2006, added in 2022, 2,4-DNT climbed from 48 to 206. DOE's report attributes the swings to rainwater infiltration and dilution.</p></article>
+      <article class="spot"><span class="status bad">Above target</span><h3>More quarry wells</h3><p>MW-1009 went from 1.0 to 450 pCi/L. MW-1013 and MW-1032 also rose above the 300 target, though DOE's trend table doesn't flag them as rising. Uranium in nearby surface water at SW-1104 went from 2.5 to 178 pCi/L between Aug. 2024 and Mar. 2025.</p></article>
+    </div>
+    <p class="small">Well data: DOE Office of Legacy Management groundwater monitoring reports, compiled by our team. Five-year average and annual values as reported. <a class="src" href="https://www.energy.gov/lm/weldon-spring-site-missouri" target="_blank" rel="noopener">DOE Weldon Spring documents</a></p>
+
+    <div class="grid-2 quarry">
+      <figure class="photo">
+        <img src="doe-quarry-map.png" alt="DOE map of the backfilled Weldon Spring Quarry south of Highway 94, between the highway and the Katy Trail, with Femme Osage Slough and Femme Osage Creek nearby" loading="lazy">
+        <figcaption>Fig. 2. Current configuration of the Weldon Spring Quarry. From <cite>Weldon Spring Site Seventh Five-Year Review</cite> (DOE Office of Legacy Management, 2026), p. 13.</figcaption>
+      </figure>
+      <div>
+        <h3>Why the quarry matters</h3>
+        <p>The quarry was the region's other dump. The Army burned explosives waste and buried TNT rubble there. From 1963 to 1969 the AEC added uranium and thorium residues, drums, machinery, soil and sludge. Some of it wasn't from Weldon Spring at all: rubble from Mallinckrodt's demolished uranium plant on Destrehan Street in St. Louis ended up here too. <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR</a> <a class="src" href="https://www.nrc.gov/docs/ML2006/ML20067B640.pdf" target="_blank" rel="noopener">NRC record</a></p>
+        <p>The quarry sits next to the Katy Trail and Femme Osage Slough, just north of the St. Charles County well field that supplies drinking water. That's why the spikes above get attention.</p>
+        <p class="note">The reassuring part, from the same agencies: DOE says monitoring has found “no evidence” that quarry contamination is moving toward the well field, and DNR reports no exceedances of allowable limits in the well field since monitoring began in 1989. <a class="src" href="https://www.energy.gov/lm/articles/weldon-spring-missouri-site-community-involvement-faq" target="_blank" rel="noopener">DOE FAQ</a> <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- ============ MYTHS ============ -->
 <section id="myths" class="section">
   <div class="wrap">
-    <p class="kicker">07 · Hysteria vs. evidence</p>
+    <p class="kicker">08 · Hysteria vs. evidence</p>
     <h2>Myths vs. facts</h2>
     <p class="intro">Tap a card to flip it. The goal isn't to say “everything is fine” or “everything is poisoned.” It's to say what the data actually shows.</p>
     <div class="flip-grid">
@@ -211,7 +289,7 @@
       <button class="flip"><div class="face front"><span class="tag">Myth</span>All of St. Louis is one big radioactive zone.</div><div class="face back"><span class="tag ok">Fact</span>The contamination is concentrated at specific sites: Weldon Spring, West Lake Landfill and Coldwater Creek. Each has its own agency, timeline and level of risk.</div></button>
       <button class="flip"><div class="face front"><span class="tag">Myth</span>Living near a site means you will get sick.</div><div class="face back"><span class="tag ok">Fact</span>Radiation risk depends on dose and how you're exposed (breathing it in, swallowing it, direct contact), not on distance alone. The serious exposures were mostly historic. That's why Congress expanded RECA in 2025 to compensate people with specific illnesses.</div></button>
       <button class="flip"><div class="face front"><span class="tag">Myth</span>Nothing has ever been done about it.</div><div class="face back"><span class="tag ok">Fact</span>Weldon Spring's surface cleanup was finished in 2001. Coldwater Creek cleanup is underway, and excavation at West Lake is scheduled to start in 2027.</div></button>
-      <button class="flip"><div class="face front"><span class="tag">Myth</span>It's all cleaned up, so the story is over.</div><div class="face back"><span class="tag ok">Fact</span>Groundwater at Weldon Spring still needs monitoring, West Lake hasn't been excavated yet, and the Coldwater Creek work runs into the late 2030s. See <a href="#remaining">what's left</a>.</div></button>
+      <button class="flip"><div class="face front"><span class="tag">Myth</span>It's all cleaned up, so the story is over.</div><div class="face back"><span class="tag ok">Fact</span>Groundwater at Weldon Spring still isn't improving in places (see <a href="#concerns">concerns</a>), West Lake hasn't been excavated yet, and the Coldwater Creek work runs into the late 2030s. See <a href="#remaining">what's left</a>.</div></button>
     </div>
   </div>
 </section>
@@ -219,7 +297,7 @@
 <!-- ============ HOTSPOTS ============ -->
 <section id="hotspots" class="section alt">
   <div class="wrap">
-    <p class="kicker">08 · The bigger picture</p>
+    <p class="kicker">09 · The bigger picture</p>
     <h2>Three area hotspots, one atomic legacy</h2>
     <p class="intro">All three trace back to the same source: Mallinckrodt Chemical Works, which refined uranium for the Manhattan Project and later the AEC. Its waste was moved, stored and dumped around the region for decades.</p>
     <div class="cards-3">
@@ -242,12 +320,20 @@
         <p>Drums of waste stored at the airport leaked into this 19-mile creek. Jana Elementary in Florissant closed in 2022. In 2026 the Army Corps demolished six homes in the Cades Cove neighborhood to reach contaminated soil underneath them. <a class="src" href="https://www.stlpr.org/health-science-environment/2024-06-05/army-corps-finishes-cleaning-contaminated-soil-near-florissant-elementary-school" target="_blank" rel="noopener">STLPR</a> <a class="src" href="https://www.stlpr.org/news-briefs/2026-09-16/army-corps-demo-homes-radioactive-contamination-coldwater-creek" target="_blank" rel="noopener">STLPR</a></p>
       </article>
     </div>
+    <h3 class="sub-h">St. Louis's atomic map</h3>
+    <ol class="atomic">
+      <li><b>1942–43 · Washington University</b> The government takes over WashU's new cyclotron for Manhattan Project plutonium work.</li>
+      <li><b>1942–57 · Downtown (Mallinckrodt)</b> Uranium is processed and machined, and uranium metal is recovered, under federal contracts.</li>
+      <li><b>1946 · Airport site</b> Land near Lambert is acquired to store the downtown plant's residues.</li>
+      <li><b>1957–66 · Weldon Spring</b> Mallinckrodt runs the new uranium plant and refines concentrates for weapons and reactors. The old Destrehan Street plant's rubble goes to the quarry.</li>
+      <li><b>1966 · Latty Avenue</b> Residues from the airport site are moved here. In 1973, some of this waste is dumped at West Lake Landfill. Runoff from the airport site had already contaminated Coldwater Creek.</li>
+    </ol>
   </div>
 </section>
 
 <section class="section" id="westlake">
   <div class="wrap">
-    <p class="kicker">09 · Next up</p>
+    <p class="kicker">10 · Next up</p>
     <h2>The EPA's West Lake cleanup</h2>
     <div class="grid-2">
       <div>
@@ -270,7 +356,7 @@
 <!-- ============ MEMORIAL ============ -->
 <section id="memorial" class="section memorial">
   <div class="wrap narrow">
-    <p class="kicker">10 · In memory</p>
+    <p class="kicker">11 · In memory</p>
     <h2>They worked in secret, without knowing the danger</h2>
     <p>Beginning in 1942, workers at Mallinckrodt Chemical Works in downtown St. Louis refined the uranium used in the world's first self-sustaining nuclear chain reaction and in the Manhattan Project. Many later processed uranium at Weldon Spring. They were sworn to secrecy and given little information about what they were handling. They became some of the most contaminated nuclear workers in history.</p>
     <p>Many of them, and many of their neighbors, later developed cancer and other illnesses. Their families spent decades fighting for recognition. That fight helped expand federal compensation for nuclear workers through EEOICPA and, in 2025, for residents through RECA.</p>
@@ -283,45 +369,70 @@
 <!-- ============ REMAINING ============ -->
 <section id="remaining" class="section">
   <div class="wrap">
-    <p class="kicker">11 · The work still ahead</p>
+    <p class="kicker">12 · The work still ahead</p>
     <h2>What's left to do</h2>
     <div class="table-wrap">
       <table class="todo">
         <thead><tr><th>Site</th><th>Remaining work</th><th>Status / timeline</th></tr></thead>
         <tbody>
-          <tr><td>Weldon Spring</td><td>Shallow groundwater under the site still has contaminants (TCE, nitrate, uranium, nitroaromatics). The 2021 five-year review found the current remedy isn't expected to make the groundwater usable again within a reasonable timeframe. <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR</a></td><td><span class="pill warn">Ongoing</span> Annual monitoring and five-year reviews; the monitoring-well network is being upgraded in phases after a 2022 review</td></tr>
+          <tr><td>Weldon Spring</td><td>Shallow groundwater under the site still has contaminants (TCE, nitrate, uranium, nitroaromatics). The 2021 five-year review found the current remedy isn't expected to make the groundwater usable again within a reasonable timeframe. <a class="src" href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR</a></td><td><span class="pill warn">Ongoing</span> Annual monitoring and five-year reviews; new deep monitoring wells planned for 2026 <a class="src" href="https://lmpublicsearch.lm.doe.gov/LMSites/50510-WellInstall.pdf" target="_blank" rel="noopener">DOE work plan</a>; seventh five-year review in 2026</td></tr>
           <tr><td>Weldon Spring Ordnance Works (Army)</td><td>Nitroaromatic groundwater contamination is still above drinking-water standards but declining.</td><td><span class="pill warn">Ongoing</span> Monitored natural attenuation + use restrictions</td></tr>
+          <tr><td>Weldon Spring Quarry</td><td>Uranium in several quarry wells spiked above the 300 pCi/L target after 2023</td><td><span class="pill warn">Watching</span> No migration toward the county well field found so far <a class="src" href="https://www.energy.gov/lm/articles/weldon-spring-missouri-site-community-involvement-faq" target="_blank" rel="noopener">DOE FAQ</a></td></tr>
           <tr><td>West Lake Landfill</td><td>Excavation, offsite disposal and an engineered cover</td><td><span class="pill">Scheduled</span> Starts late 2027, ~2038 completion</td></tr>
           <tr><td>Coldwater Creek</td><td>Soil cleanup along the creek and nearby properties</td><td><span class="pill bad">In progress</span> The Army Corps' schedule puts full completion about 13 years out, as of 2025 <a class="src" href="https://www.epa.gov/system/files/documents/2025-04/2025-04_slaps-21-day-epa-administrator-request_508compliant.pdf" target="_blank" rel="noopener">EPA, Apr. 2025</a></td></tr>
           <tr><td>The public</td><td>Make sure residents learn this from reliable sources, not from rumors or emergency letters</td><td><span class="pill">You're here</span> <a href="#plan">See our plan ↓</a></td></tr>
         </tbody>
       </table>
     </div>
-    <figure class="photo narrow-photo"><img src="https://www.energy.gov/sites/default/files/styles/photo_gallery_515_x_325_/public/Current%20Site%20-%20Well%202054%20-%20May%202016.jpg?itok=Xn5GKHqh" alt="A groundwater monitoring well at the Weldon Spring Site" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>One of more than 100 groundwater monitoring wells at the site. These wells are how the remaining contamination is tracked. <span>Photo: U.S. Department of Energy.</span></figcaption></figure>
+    <figure class="photo narrow-photo"><img src="https://www.energy.gov/sites/default/files/styles/photo_gallery_515_x_325_/public/Current%20Site%20-%20Well%202054%20-%20May%202016.jpg?itok=Xn5GKHqh" alt="A groundwater monitoring well at the Weldon Spring Site" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>One of the site's groundwater monitoring wells. These wells are how the remaining contamination is tracked. <span>Photo: U.S. Department of Energy.</span></figcaption></figure>
   </div>
 </section>
 
 <!-- ============ PLAN ============ -->
 <section id="plan" class="section dark plan">
   <div class="wrap">
-    <p class="kicker">12 · Our plan</p>
-    <h2>Three steps that turn fear into facts</h2>
-    <p class="intro light">The waste was sealed in 2001. What never got fixed is that most neighbors still learn about it from rumors or, like the Pattonville parents, from an emergency letter. Our plan uses programs that already exist, so it costs almost nothing and can start this school year.</p>
-    <div class="plan-grid">
+    <p class="kicker">13 · Our plan</p>
+    <h2>Turning fear into facts</h2>
+
+    <h3 class="sub-h light-h">Why we need a plan at all</h3>
+    <div class="why-grid">
+      <div><strong>Rumors are growing</strong><p>As West Lake and Coldwater Creek make headlines, St. Louis's reputation as a “radioactive city” keeps spreading, and so does misinformation. People who hear only rumors either panic or tune out.</p></div>
+      <div><strong>The real data is buried</strong><p>The groundwater numbers in <a href="#concerns">section 07</a> sit in long technical reports. Most neighbors will never read them, so they can't tell a real concern from a myth.</p></div>
+      <div><strong>West Lake is next</strong><p>Excavation at West Lake starts in late 2027. Weldon Spring is the region's finished example of a cleanup. If its story is told clearly, it can show West Lake's neighbors what to expect and what to keep asking about.</p></div>
+    </div>
+
+    <h3 class="sub-h light-h">What the Interpretive Center doesn't cover</h3>
+    <p class="light">The center is a great starting point, which is why step 1 sends people there. But going through DOE's own program list, we found gaps: <a class="src" href="https://www.energy.gov/documents/wss-field-trips-and-outreach-programs-school-year-2026-2027" target="_blank" rel="noopener">DOE program booklet</a></p>
+    <ul class="gaps">
+      <li><b>No adult programs.</b> Every listed program is for K–12 students. The parents and homeowners who hear the rumors only get occasional public events.</li>
+      <li><b>Groundwater gets one program.</b> Only “Subsurface Investigation” covers it, and nothing on the list presents current results like the uranium wells that aren't improving.</li>
+      <li><b>The quarry is out of sight.</b> It's 4 miles away, fenced, and not part of the visit, even though it's closest to the county well field.</li>
+      <li><b>DOE tells its own story.</b> The center is run by the agency responsible for the site, and nothing in the program list presents Missouri DNR's concerns.</li>
+      <li><b>Schools must arrange their own buses.</b> That cost keeps some classes away, and off-site visits are mostly limited to November–February.</li>
+    </ul>
+
+    <h3 class="sub-h light-h">Four steps</h3>
+    <div class="plan-grid four">
       <article class="plan-card">
         <span class="num">1</span>
-        <h3>Put every local student on top of the cell</h3>
+        <h3>Get every local student to the site</h3>
         <p><b>Who:</b> teachers in St. Charles County schools, starting with Francis Howell, which sits on former ordnance works land.</p>
-        <p><b>How:</b> book the Interpretive Center's field trips. DOE runs them for free, and they include a hike to the top of the disposal cell. Schools only provide the bus. One trip per grade (middle school history, high school science) reaches every student. <a class="src" href="https://www.energy.gov/documents/wss-field-trips-and-outreach-programs-school-year-2026-2027" target="_blank" rel="noopener">DOE program booklet</a></p>
+        <p><b>How:</b> book a free trip combining “From Factories to Foxgloves” (history), “Subsurface Investigation” (groundwater) and the cell hike. For schools that can't pay for a bus, DOE staff will bring the “History and Science of the Weldon Spring Site” program to the school at no cost. <a class="src" href="https://www.energy.gov/documents/wss-field-trips-and-outreach-programs-school-year-2026-2027" target="_blank" rel="noopener">DOE booklet</a></p>
       </article>
       <article class="plan-card">
         <span class="num">2</span>
         <h3>Answer rumors where they start</h3>
-        <p><b>Who:</b> our team, parent groups and public libraries near the three sites.</p>
-        <p><b>How:</b> turn the <a href="#myths">myths vs. facts</a> cards into a one-page handout with a QR code linking to this site and to the DOE and EPA data. Share it in school newsletters and at library branches. The only cost is printing.</p>
+        <p><b>Who:</b> our team, parent groups and libraries near the three sites.</p>
+        <p><b>How:</b> turn the <a href="#myths">myths vs. facts</a> cards into a one-page handout with a QR code to this site. Share it in school newsletters and at library branches. The only cost is printing.</p>
       </article>
       <article class="plan-card">
         <span class="num">3</span>
+        <h3>Put the data in plain language</h3>
+        <p><b>Who:</b> DOE, Missouri DNR and local state legislators.</p>
+        <p><b>How:</b> send them our one-page summary of the well data. Ask DOE to post a plain-language results sheet at the Interpretive Center every year, and to include the quarry and DNR's concerns. Comments can also go into DOE's five-year review public survey. We're also requesting interviews with DNR and DOE. <a class="src" href="https://www.energy.gov/sites/default/files/2025-09/WeldonSpringSiteCERCLA5YearReviewSurvey_20250825.pdf" target="_blank" rel="noopener">DOE five-year review survey</a></p>
+      </article>
+      <article class="plan-card">
+        <span class="num">4</span>
         <h3>Help families file before the RECA deadline</h3>
         <p><b>Who:</b> residents of covered ZIP codes in St. Charles County and North St. Louis County, and survivors of those who have died.</p>
         <p><b>How:</b> host a claim-help night with a congressional office or the Missouri Coalition for the Environment. Living claimants can receive $50,000 or reimbursement of documented medical costs, and survivors $25,000. <b>Claims are due December 31, 2027.</b> <a class="src" href="https://bell.house.gov/reca" target="_blank" rel="noopener">U.S. House RECA guide</a> <a class="src" href="https://www.hawley.senate.gov/reca/" target="_blank" rel="noopener">Sen. Hawley's RECA page</a></p>
@@ -329,8 +440,8 @@
     </div>
     <figure class="photo wide-photo"><img src="https://www.energy.gov/sites/default/files/styles/photo_gallery_515_x_325_/public/Students%20on%20Disposal%20Cell%20-%201.jpg?itok=Mv04mX1d" alt="Students walking up the path to the top of the Weldon Spring disposal cell" loading="lazy" referrerpolicy="no-referrer" onerror="this.closest('figure').remove()"><figcaption>Students on the disposal cell. Step 1 is about getting every local student here. <span>Photo: U.S. Department of Energy.</span></figcaption></figure>
     <div class="feasible">
-      <div><strong>$0</strong><span>DOE field trips and programs</span></div>
-      <div><strong>1 page</strong><span>handout, printing only</span></div>
+      <div><strong>$0</strong><span>DOE field trips and in-school programs</span></div>
+      <div><strong>1 page</strong><span>handout and data summary, printing only</span></div>
       <div><strong>Dec 31, 2027</strong><span>RECA claim deadline</span></div>
     </div>
     <div class="hero-cta">
@@ -343,7 +454,7 @@
 <!-- ============ LEARN ============ -->
 <section id="learn" class="section alt">
   <div class="wrap">
-    <p class="kicker">13 · Watch &amp; read</p>
+    <p class="kicker">14 · Watch &amp; read</p>
     <h2>Go deeper</h2>
     <div class="cards-3">
       <a class="doc" href="https://www.youtube.com/results?search_query=The+First+Secret+City+documentary" target="_blank" rel="noopener">
@@ -371,6 +482,9 @@
       <li><a href="https://dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-site" target="_blank" rel="noopener">Missouri DNR: Weldon Spring Site</a></li>
       <li><a href="https://www.dnr.mo.gov/waste-recycling/sites-regulated-facilities/federal/weldon-spring-ordnance-works" target="_blank" rel="noopener">Missouri DNR: Weldon Spring Ordnance Works</a></li>
       <li><a href="https://www.epa.gov/mo/west-lake-landfill-dashboard" target="_blank" rel="noopener">EPA: West Lake Landfill dashboard</a></li>
+      <li><a href="https://lmpublicsearch.lm.doe.gov/LMSites/S31922_WEL_Sixth5YearReview.pdf" target="_blank" rel="noopener">DOE: Weldon Spring Site Sixth Five-Year Review (2021)</a></li>
+      <li><a href="https://lmpublicsearch.lm.doe.gov/LMSites/50510-WellInstall.pdf" target="_blank" rel="noopener">DOE: 2026 Deep Monitoring Well Installation Work Plan</a></li>
+      <li><a href="https://www.energy.gov/lm/articles/weldon-spring-missouri-site-community-involvement-faq" target="_blank" rel="noopener">DOE: Weldon Spring Site community FAQ</a></li>
       <li><a href="https://moenvironment.org/our-work/hazardous-waste/reca/" target="_blank" rel="noopener">Missouri Coalition for the Environment: RECA guide for the St. Louis region</a></li>
       <li><a href="https://www.energy.gov/documents/wss-field-trips-and-outreach-programs-school-year-2026-2027" target="_blank" rel="noopener">DOE: Weldon Spring field trips and outreach programs, 2026–27</a></li>
       <li><a href="https://www.epa.gov/system/files/documents/2025-04/2025-04_west-lake-landfill-ou1-remediation-timeline_public_508compliant.pdf" target="_blank" rel="noopener">EPA: West Lake Landfill remediation timeline (April 2025)</a></li>
@@ -390,7 +504,7 @@
 
 <footer class="footer">
   <p>A student education project. Facts are drawn from DOE, EPA, Missouri DNR and Army Corps of Engineers sources and from regional reporting. Site conditions and schedules change, so check the official sources above for the latest.</p>
-  <p class="small">Last updated December 2026. Photos: U.S. Department of Energy (public domain). Site map base imagery: Google Earth.</p>
+  <p class="small">Last updated December 2026. Photos, maps, Table 1 and the leachate chart: U.S. Department of Energy (public domain). Aerial base imagery: Google Earth. Well data compiled by our team from DOE monitoring reports.</p>
 </footer>
 
 <script src="script.js"></script>

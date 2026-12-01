@@ -13,4 +13,9 @@ Then open http://localhost:8000
 - `index.html` – all page content
 - `style.css` – design
 - `script.js` – menu, flip cards, map legend, scroll effects
-- `site-map.png` – annotated site map (keep it in the same folder as index.html)
+- `site-map.png` – annotated aerial map
+- `doe-site-map.png`, `doe-quarry-map.png` – DOE maps (Seventh Five-Year Review, 2026)
+- `doe-table1a.png`, `doe-table1b.png` – DOE pre-cleanup contaminant table
+- `leachate-flow.png` – DOE leachate flow chart
+
+Keep every file in the same folder as index.html (no subfolders).
